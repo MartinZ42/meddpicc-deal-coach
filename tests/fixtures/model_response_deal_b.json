@@ -1,0 +1,59 @@
+{
+  "deal_name": "Halvorsen Medical – Demand forecasting",
+  "elements": {
+    "metrics": {
+      "score": 2,
+      "evidence": "COO quantified 4.2M EUR excess stock per year and confirmed by email a 20% reduction within 12 months (about 840k EUR per year).",
+      "gap": "Value of avoided stock-outs is not quantified.",
+      "next_question": "What do the stock-outs at the two plants cost you per year in lost sales or expediting?"
+    },
+    "economic_buyer": {
+      "score": 2,
+      "evidence": "COO owns the budget, met twice, joined the solution workshop.",
+      "gap": "CFO signature is required above 500k EUR; CFO not met.",
+      "next_question": "What will the CFO need to see to sign off on an investment of this size?"
+    },
+    "decision_criteria": {
+      "score": 2,
+      "evidence": "Criteria from RFP and COO: forecast accuracy, time to value, ERP integration, manufacturing references.",
+      "gap": "Weighting of the criteria is unknown.",
+      "next_question": "How will the steering committee weigh accuracy against time to value?"
+    },
+    "decision_process": {
+      "score": 1,
+      "evidence": "Steering committee recommendation in 4 weeks, then COO decision; CFO signs above 500k EUR.",
+      "gap": "Dates and members of the steering committee and the CFO step are not confirmed.",
+      "next_question": "Who sits on the steering committee, and when is the CFO involved?"
+    },
+    "paper_process": {
+      "score": 0,
+      "evidence": "",
+      "gap": "Procurement not contacted, legal review not started, security questionnaire not received.",
+      "next_question": "Which steps do procurement, legal and IT security need, and how long do they usually take?"
+    },
+    "identify_pain": {
+      "score": 2,
+      "evidence": "Forecast errors cause excess stock and stock-outs; board will cut the working-capital budget if nothing changes.",
+      "gap": "–",
+      "next_question": ""
+    },
+    "champion": {
+      "score": 2,
+      "evidence": "Head of Supply Chain Planning arranged the COO meeting, shared the business-case template and presented the approach in the steering committee.",
+      "gap": "–",
+      "next_question": ""
+    },
+    "competition": {
+      "score": 1,
+      "evidence": "Global consultancy and a software vendor shortlisted; internal build rejected.",
+      "gap": "Position against the software vendor is unknown.",
+      "next_question": "How does the team see the software vendor's own forecasting tool compared to our approach?"
+    }
+  },
+  "summary": "Strong value case, a confirmed economic buyer and a tested champion. The biggest risk is the untouched paper process: procurement, legal and security could push the signature beyond the target quarter.",
+  "next_steps": [
+    "Ask the champion to introduce procurement and legal this week and agree the paper process with dates.",
+    "Prepare a one-page CFO brief with the 840k EUR value case and request a short CFO meeting through the COO.",
+    "Clarify the data residency questions with the Head of Enterprise Architecture before the steering committee."
+  ]
+}
