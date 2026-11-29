@@ -214,4 +214,4 @@ Built by a B2B enterprise sales leader working in full-cycle sales of software, 
 
 ## License
 
-MIT – see [LICENSE](LICENSE).
+MIT – see [LICENSE](LICENSE)...
