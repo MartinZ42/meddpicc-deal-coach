@@ -212,7 +212,7 @@ Issues and suggestions are welcome – for example ideas for better rules, new o
 
 ## About the author
 
-Built by a B2B enterprise sales leader working in full-cycle sales of software, IT consulting and implementation projects – deal sizes from 50k to 2M EUR, sales cycles of two to ten months, many decision makers, RFPs and procurement. The Deal Coach is part of a larger personal framework for AI-assisted sales work.
+Martin is a B2B enterprise sales leader who has spent the last five years building sales organisations for data, cloud and AI companies in DACH. His work encompasses full-cycle sales of software, IT consulting and implementation projects, with deal values ranging from €50K to over €2M. His sales cycles typically span two to ten months, involving numerous decision makers, RFPs and procurement processes. With 25 years of sales and leadership experience, as well as hands-on knowledge of agentic AI. The Deal Coach is part of his larger personal framework for AI-assisted sales work.
 
 ## License
 
