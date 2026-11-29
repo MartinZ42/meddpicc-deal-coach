@@ -23,7 +23,7 @@ Design choices:
 - **Structured output.** The agent must answer through a tool with a fixed JSON schema, which the code validates.
 - **Notes are data.** The notes are passed to the model as data inside tags; instructions inside them are ignored.
 
-<img src="docs/images/meddpicc-deal-coach.jpg" alt="MEDDPICC Deal Coach: deal notes in, coaching out" width="200">
+<img src="docs/images/meddpicc_deal_coach.jpg" alt="MEDDPICC Deal Coach: deal notes in, coaching out" width="200">
 
 ## Why
 
