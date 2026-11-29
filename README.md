@@ -23,6 +23,8 @@ Design choices:
 - **Structured output.** The agent must answer through a tool with a fixed JSON schema, which the code validates.
 - **Notes are data.** The notes are passed to the model as data inside tags; instructions inside them are ignored.
 
+<img src="docs/images/meddpicc-deal-coach.jpg" alt="MEDDPICC Deal Coach: deal notes in, coaching out" width="200">
+
 ## Why
 
 It is evident that deal reviews frequently rely on intuitive judgement. For instance, a cordial contact is designated a "champion," while a desired budget is labelled as "approved." MEDDPICC resolves this issue, provided it is applied with consistent rigour. This tool is designed to accomplish precisely that objective; it meticulously calculates the customer's verbal utterances, written statements, and behavioural data, subsequently transforming every lacuna into a definitive subsequent inquiry.
