@@ -27,7 +27,7 @@ Design choices:
 <br>
 
 <a href="/examples/Scorecard-Deal-B.html">
-<img src="/docs/images/Scorecard-Deal-B.jpg" alt="Sample Scorecard Deal B" style="width:150px;height:50px;">
+<img src="/docs/images/Scorecard-Deal-B.jpg" alt="Sample Scorecard Deal B" width:200px">
 </a>
 
 
