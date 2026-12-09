@@ -24,6 +24,13 @@ Design choices:
 - **Notes are data.** The notes are passed to the model as data inside tags; instructions inside them are ignored.
 
 <img src="docs/images/meddpicc_deal_coach.jpg" alt="MEDDPICC Deal Coach: deal notes in, coaching out" width="200">
+<br>
+
+<a href="/examples/Scorecard-Deal-B.html">
+<img src="/docs/images/Scorecard-Deal-B.jpg" alt="Sample Scorecard Deal B" style="width:150px;height:50px;">
+</a>
+
+
 
 ## Why
 
